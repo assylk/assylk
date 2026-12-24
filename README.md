@@ -1,124 +1,88 @@
-<h1 align="center"><b>Hey , I'm Assyl Chouikh </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
-<p align="center">
-  <a href=""><img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=cyan&size=25&center=true&vCenter=true&width=600&height=100&lines=Hey!+It's+Assyl+Chouikh..&hearts;++;Full+Stack+Developer,;Machine+Learning+Enthusiast,;Love+to+learn+new+stuffs..<3"></a>
-</p>
+<div align="center">
 
+# Assyl Chouikh
 
-<!--
-<p align="center">
-## [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Architects+Daughter&color=0099DD&size=30&lines=Hey!+It's+Assyl+Chouikh!;Computer+Science+Student;Full+Stack+Web+Developer;Freelancer;DS%20|%20AI%20|%20ML%20Enthusiastic;Always%20learning%20new%20things)](https://github.com/assylk) 
-  </p> -->
-  
-<!--  Ceci mon Avatar-->
+**Software Engineer · Co-Founder & CTO at [Opto](https://opto.tn/) · Engineering Student at ISITCom**
 
-<!--  About me -->
-<!--## <picture><img src = "assets/about_me.gif" width = 50px></picture> **About me**-->
-**About me**
+I build web, mobile and real-time products, with a focus on sports technology.
 
-I'm Assyl Chouikh, a Computer Science student at Institut Supérieur des Mathématiques Appliquées et Informatique de Kairouan (ISMAIK) in Tunisia 💻. I'm passionate about software development and machine learning, always eager to learn and explore new technologies.
-
-<!-- Let's Connect..! -->
-# <b> Let's Connect..!</b><img src="https://github.com/0xAbdulKhalid/0xAbdulKhalid/raw/main/assets/mdImages/handshake.gif" width ="80">
-
-
-[![Linkedin Badge](https://img.shields.io/badge/-AssylChouikh-0e76a8?style=flat&labelColor=0e76a8&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/assyl-chouikh-b56988243) 
-[![Mail Badge](https://img.shields.io/badge/-@AssylChouikh-e84393?style=flat&labelColor=e84393&logo=instagram&logoColor=white)](https://www.instagram.com/assyl_chouikh/)
-[![Mail Badge](https://img.shields.io/badge/-AssylChouikh-c0392b?style=flat&labelColor=c0392b&logo=gmail&logoColor=white)](mailto:chouikhassyl7@gmail.com)
-
-<!-- YouTube Channel Views /GitHub followers /visitors/Age  -->
-
-![GitHub followers](https://img.shields.io/github/followers/assylk?style=social)
-[![wakatime](https://wakatime.com/badge/user/d449fe9f-24c1-4268-a564-6c3a55aa7e26.svg)](https://wakatime.com/@d449fe9f-24c1-4268-a564-6c3a55aa7e26)
-<!--![visitors](https://visitor-badge.glitch.me/badge?page_id=AssylChouikh.AssylChouikh)-->
-![Github Page Visit Count](https://komarev.com/ghpvc/?username=assylk)
-<img src="https://img.shields.io/badge/Age-21-blue" />
-
-<!-- Ligne  -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
-<!-- TODO: Add last video link 
-
-- 🔭 I'm currently an intern at @DMNOVA
-- :computer: Most used line of code `git commit -m "Initial Commit"`
-- 🤔 I'm looking for help with Outstanding Video ideas.
-- 📫 How to reach me: chouikhassyl7@gmail.com.
-- 😄 Pronouns: Chouikhation,Assyl.
--->
-
-
-<!-- Skills  -->
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width ="25"><b> Skills</b>
-<br>
-
-### Programming Languages
-[![Javascript Badge](https://img.shields.io/badge/-Javascript-F0DB4F?style=for-the-badge&labelColor=black&logo=javascript&logoColor=F0DB4F)](#)
-[![Typescript Badge](https://img.shields.io/badge/-Typescript-007acc?style=for-the-badge&labelColor=black&logo=typescript&logoColor=007acc)](#)
-[![Python Badge](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&labelColor=black&logo=python&logoColor=white)](#)
-[![Java Badge](https://img.shields.io/badge/-Java-007396?style=for-the-badge&labelColor=black&logo=java&logoColor=white)](#)
-[![C Badge](https://img.shields.io/badge/-C-A8B9CC?style=for-the-badge&labelColor=black&logo=c&logoColor=white)](#)
-
-### Frameworks & Technologies
-[![Next.js Badge](https://img.shields.io/badge/-Next.js-000000?style=for-the-badge&labelColor=black&logo=next.js&logoColor=white)](#)
-[![Angular Badge](https://img.shields.io/badge/-Angular-DD0031?style=for-the-badge&labelColor=black&logo=angular&logoColor=DD0031)](#)
-[![Machine Learning Badge](https://img.shields.io/badge/-Machine%20Learning-01D277?style=for-the-badge&labelColor=black)](#)
-
-<!-- Github Stats   -->
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35"><b> Github Stats </b>
-<img align="right" width=200px height=200px alt="side_sticker" src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" />
-
-![Your Repository's Stats](https://github-readme-stats.vercel.app/api/top-langs/?username=assylk&show_icons=true&locale=en&layout=compact&langs_count=50&theme=algolia)
-![Your Repository's Stats](https://github-readme-stats.vercel.app/api?username=assylk&show_icons=true&theme=radical)
-[![Harlok's WakaTime stats](https://github-readme-stats.vercel.app/api/wakatime?username=assylchk)](https://github.com/anuraghazra/github-readme-stats)
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=assylk&&theme=algolia" alt="AssylChouikh" /></p>
-
-![](https://github-readme-activity-graph.vercel.app/graph?username=assylk&theme=react)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
-<div align="center" >
-
-| Choose your language         | Flags                                                                                                              |
-| -------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
-| [EN-UK](./README.md)       | <img width="15%" alt="Node4Devs Logo" title="United Kingdom Flag (UK)" src="./assets/images/flags/UK.png" /> |
-| [FR-FRA](./README-FR-FRA.md) | <img width="15%" alt="Node4Devs Logo" title="France Flag (FR)" src="./assets/images/flags/France.png" />        |
-| [AR-TN](./README-AR-TN.md) | <img width="15%" alt="Node4Devs Logo" title="Tunisia Flag (TN)" src="./assets/images/flags/Tunisia.png" />        |
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF6A2A?style=flat-square&logo=vercel&logoColor=white)](https://assylchouikh.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/assyl-chouikh-b56988243/)
+[![Email](https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:contact@assylchouikh.com)
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
+---
 
-[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=assylk&repo=Portfolio&theme=react)](https://github.com/assylk/Portfolio)
-[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=assylk&repo=php-institut-project&theme=react)](https://github.com/assylk/php-institut-project)
-[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=assylk&repo=Pacman-Java&theme=react)](https://github.com/assylk/Pacman-Java)
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
+## About
 
-Credit: [Assyl Chouikh](https://github.com/assylk) 
+- Leading the technical direction of **Opto**, a sports technology startup.
+- Building **Tunisian Football Fantasy** for Ligue 1, used by around 3,000 people.
+- Studying telecommunications and computing engineering at **ISITCom, Sousse**.
+- Open to freelance projects and professional opportunities.
 
-Last Edited on: 28/11/2024
-<details> 
-  <summary>  <img src="./assets/giphy.gif" width="30px" alt="Git"/>GitHub Profile Stats </summary>
-  <div>
-  <samp>
-      <br/>
-            <p align="center">
-      </p>
-        <p align="center">
-          <a href="https://github.com/AzizBenIsmail/">
-          <img width="45%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AzizBenIsmail&theme=gruvbox&layout=compact&hide_border=true"
-          alt="1999AZZAR :: Top Langs by repo" />
-          <img width="45%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AzizBenIsmail&theme=gruvbox&layout=compact&hide_border=true"
-          alt="1999AZZAR :: Top Langs by commit" />
-          </a>
-        </p>
-    <br>
+## Featured Projects
 
-## <img src="https://media.giphy.com/media/dxIWYNNVCxFXdP76XE/giphy.gif" width ="25"><b> Trophies</b>
+| Project | Description | Link |
+| :--- | :--- | :--- |
+| **Tunisian Football Fantasy** | Fantasy football for Tunisia’s Ligue 1, on web and mobile | [Web](https://tff.tn/) · [App](https://app.tff.tn/) |
+| **Math with 3awadi** | Client e-learning platform with live sessions, replays and subscriptions | [Visit](https://mathwith3awadi.tn/) |
+| **FitGenius** | AI fitness app with real-time exercise form feedback (Python, Flask) | [Code](https://github.com/assylk/Fit-Genius) |
+| **KHOTOUA** | Parent dashboard and data pipeline for a children’s educational game | [Portfolio](https://assylchouikh.com) |
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=assylk&theme=nord&column=7)](https://github.com/Naderab/github-profile-trophy)
+## Tech Stack
 
-<br>
-</details>
+**Languages**<br>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
+**Frameworks and mobile**<br>
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 
+**Data**<br>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![TimescaleDB](https://img.shields.io/badge/TimescaleDB-FDB515?style=flat-square&logo=timescale&logoColor=black)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white)
 
+**DevOps and observability**<br>
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+
+## Experience
+
+**Co-Founder & CTO, Opto** · *Nov 2025 – Present*<br>
+Technical architecture and delivery of sports products, including solutions for padel clubs and enterprise clients.
+
+**Software Development Intern, DM NOVA** · *Feb 2025 – Jun 2025*<br>
+Event-driven services and a real-time analytics dashboard for a connected education platform.
+
+**Software Development Intern, DM NOVA** · *Jul 2024 – Sep 2024*<br>
+Back-office portal and secure APIs for a VR mobile game, with parental review tools.
+
+## Education
+
+- **IT Engineering**, ISITCom, Sousse (in progress, year 2)
+- **Bachelor’s in Computer Science**, ISMAIK, Kairouan
+
+## Certifications
+
+- **NVIDIA:** Fundamentals of Deep Learning
+- **freeCodeCamp:** [JavaScript Algorithms & Data Structures](https://freecodecamp.org/certification/assyl-chouikh/javascript-algorithms-and-data-structures) · [Front-End Libraries](https://freecodecamp.org/certification/assyl-chouikh/front-end-development-libraries) · [Scientific Computing with Python](https://freecodecamp.org/certification/assyl-chouikh/scientific-computing-with-python-v7) · [Responsive Web Design](https://freecodecamp.org/certification/assyl-chouikh/responsive-web-design)
+
+---
+
+<div align="center">
+
+**Have a product idea or an opportunity?** [Let’s talk.](mailto:contact@assylchouikh.com)
+
+</div>
